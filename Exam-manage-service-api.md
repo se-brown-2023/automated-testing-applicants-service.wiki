@@ -2,13 +2,9 @@
 
 API for exam-manager-service.
 
-Base URLs:
-
-* <a href="https://localhost:8080/manage">https://localhost:8080/manage</a>
-
 License: <a href="http://www.apache.org/licenses/LICENSE-2.0.html">Apache 2.0</a>
 
-<h1 id="exam-manager-openapi-3-0-exam">Exam</h1>
+<h1 id="exam-manager-openapi-3-0-exam">exam</h1>
 
 Operations with exams.
 
@@ -20,7 +16,7 @@ Operations with exams.
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/exam \
+curl -X GET http://localhost:8000/api/exam \
   -H 'Accept: application/json'
 
 ```
@@ -132,7 +128,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X POST https://localhost:8080/manage/api/exam \
+curl -X POST http://localhost:8000/api/exam \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json'
 
@@ -239,7 +235,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/exam/{exam_id} \
+curl -X GET http://localhost:8000/api/exam/{exam_id} \
   -H 'Accept: application/json'
 
 ```
@@ -312,7 +308,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X DELETE https://localhost:8080/manage/api/exam/{exam_id}
+curl -X DELETE http://localhost:8000/api/exam/{exam_id}
 
 ```
 
@@ -348,7 +344,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X POST https://localhost:8080/manage/api/exam/{exam_id}/add_tasks \
+curl -X POST http://localhost:8000/api/exam/{exam_id}/add_tasks \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json'
 
@@ -431,7 +427,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/exam/examinee/{examiner_id} \
+curl -X GET http://localhost:8000/api/exam/examinee/{examiner_id} \
   -H 'Accept: application/json'
 
 ```
@@ -545,7 +541,7 @@ Operations with tasks.
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/task \
+curl -X GET http://localhost:8000/api/task \
   -H 'Accept: application/json'
 
 ```
@@ -621,7 +617,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X POST https://localhost:8080/manage/api/task \
+curl -X POST http://localhost:8000/api/task \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json'
 
@@ -704,7 +700,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/task/{task_id} \
+curl -X GET http://localhost:8000/api/task/{task_id} \
   -H 'Accept: application/json'
 
 ```
@@ -765,7 +761,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X DELETE https://localhost:8080/manage/api/task/{task_id}
+curl -X DELETE http://localhost:8000/api/task/{task_id}
 
 ```
 
@@ -801,7 +797,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/task/exam/{exam_id} \
+curl -X GET http://localhost:8000/api/task/exam/{exam_id} \
   -H 'Accept: application/json'
 
 ```
@@ -887,7 +883,7 @@ Operations with tests.
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/test \
+curl -X GET http://localhost:8000/api/test \
   -H 'Accept: application/json'
 
 ```
@@ -948,7 +944,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X POST https://localhost:8080/manage/api/test \
+curl -X POST http://localhost:8000/api/test \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json'
 
@@ -1013,7 +1009,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/test/{test_id} \
+curl -X GET http://localhost:8000/api/test/{test_id} \
   -H 'Accept: application/json'
 
 ```
@@ -1065,7 +1061,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X DELETE https://localhost:8080/manage/api/test/{test_id}
+curl -X DELETE http://localhost:8000/api/test/{test_id}
 
 ```
 
@@ -1101,7 +1097,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/test/task/{test_id} \
+curl -X GET http://localhost:8000/api/test/task/{test_id} \
   -H 'Accept: application/json'
 
 ```
@@ -1172,7 +1168,7 @@ Operations with tests.
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/exam_session \
+curl -X GET http://localhost:8000/api/exam_session \
   -H 'Accept: application/json'
 
 ```
@@ -1255,7 +1251,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X POST https://localhost:8080/manage/api/exam_session \
+curl -X POST http://localhost:8000/api/exam_session \
   -H 'Content-Type: application/json' \
   -H 'Accept: application/json'
 
@@ -1334,7 +1330,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/exam_session/{exam_session_id} \
+curl -X GET http://localhost:8000/api/exam_session/{exam_session_id} \
   -H 'Accept: application/json'
 
 ```
@@ -1403,7 +1399,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X DELETE https://localhost:8080/manage/api/exam_session/{exam_session_id}
+curl -X DELETE http://localhost:8000/api/exam_session/{exam_session_id}
 
 ```
 
@@ -1439,7 +1435,7 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/exam_session/{exam_id} \
+curl -X GET http://localhost:8000/api/exam_session/{exam_id} \
   -H 'Accept: application/json'
 
 ```
@@ -1532,7 +1528,7 @@ Operations with submissions.
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/submission/{submission_id} \
+curl -X GET http://localhost:8000/api/submission/{submission_id} \
   -H 'Accept: application/json'
 
 ```
@@ -1594,12 +1590,12 @@ None
 
 ```shell
 # You can also use wget
-curl -X GET https://localhost:8080/manage/api/submission/{exam_session_id} \
+curl -X GET http://localhost:8000/api/submission/by_exam_session_id/{exam_session_id} \
   -H 'Accept: application/json'
 
 ```
 
-`GET /api/submission/{exam_session_id}`
+`GET /api/submission/by_exam_session_id/{exam_session_id}`
 
 *Get submissions by exam session id*
 
@@ -1664,6 +1660,182 @@ Status Code **200**
 |»» actual_output_data|string|false|none|none|
 |»» passed|boolean|false|none|none|
 |»» elapsed_time|integer(int128)|false|none|none|
+
+<aside class="warning">
+To perform this operation, you must be authenticated by means of one of the following methods:
+None
+</aside>
+
+<h1 id="exam-manager-openapi-3-0-examinee">examinee</h1>
+
+## getExaminees
+
+<a id="opIdgetExaminees"></a>
+
+> Code samples
+
+```shell
+# You can also use wget
+curl -X GET http://localhost:8000/api/examinee \
+  -H 'Accept: application/json'
+
+```
+
+`GET /api/examinee`
+
+*Get examinees*
+
+Endpoint for getting examinees.
+
+> Example responses
+
+> 200 Response
+
+```json
+[
+  {
+    "id": 10,
+    "first_name": "string",
+    "last_name": "string",
+    "email": "string",
+    "phone_number": "string"
+  }
+]
+```
+
+<h3 id="getexaminees-responses">Responses</h3>
+
+|Status|Meaning|Description|Schema|
+|---|---|---|---|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|Successful operation.|Inline|
+
+<h3 id="getexaminees-responseschema">Response Schema</h3>
+
+Status Code **200**
+
+|Name|Type|Required|Restrictions|Description|
+|---|---|---|---|---|
+|*anonymous*|[[ExamineeComponent](#schemaexamineecomponent)]|false|none|none|
+|» id|integer(int64)|false|none|none|
+|» first_name|string|false|none|none|
+|» last_name|string|false|none|none|
+|» email|string|false|none|none|
+|» phone_number|string|false|none|none|
+
+<aside class="warning">
+To perform this operation, you must be authenticated by means of one of the following methods:
+None
+</aside>
+
+## createExaminee
+
+<a id="opIdcreateExaminee"></a>
+
+> Code samples
+
+```shell
+# You can also use wget
+curl -X POST http://localhost:8000/api/examinee \
+  -H 'Content-Type: application/json' \
+  -H 'Accept: application/json'
+
+```
+
+`POST /api/examinee`
+
+*Creating a new examinee*
+
+Endpoint for creating a new examinee. Requires a JSON payload with exam session details in the request body.
+
+> Body parameter
+
+```json
+{
+  "id": 10,
+  "first_name": "string",
+  "last_name": "string",
+  "email": "string",
+  "phone_number": "string"
+}
+```
+
+<h3 id="createexaminee-parameters">Parameters</h3>
+
+|Name|In|Type|Required|Description|
+|---|---|---|---|---|
+|body|body|[ExamineeComponent](#schemaexamineecomponent)|true|JSON payload containing Test.|
+
+> Example responses
+
+> 200 Response
+
+```json
+{
+  "id": 10,
+  "first_name": "string",
+  "last_name": "string",
+  "email": "string",
+  "phone_number": "string"
+}
+```
+
+<h3 id="createexaminee-responses">Responses</h3>
+
+|Status|Meaning|Description|Schema|
+|---|---|---|---|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|Successful operation.|[ExamineeComponent](#schemaexamineecomponent)|
+|400|[Bad Request](https://tools.ietf.org/html/rfc7231#section-6.5.1)|Bad Request. The request was invalid or malformed.|None|
+|405|[Method Not Allowed](https://tools.ietf.org/html/rfc7231#section-6.5.5)|The specified HTTP method is not supported for this resource.|None|
+
+<aside class="warning">
+To perform this operation, you must be authenticated by means of one of the following methods:
+None
+</aside>
+
+## getExamineeById
+
+<a id="opIdgetExamineeById"></a>
+
+> Code samples
+
+```shell
+# You can also use wget
+curl -X GET http://localhost:8000/api/examinee/{examinee_id} \
+  -H 'Accept: application/json'
+
+```
+
+`GET /api/examinee/{examinee_id}`
+
+*Get examinee by id*
+
+Endpoint for getting examinee by id.
+
+<h3 id="getexamineebyid-parameters">Parameters</h3>
+
+|Name|In|Type|Required|Description|
+|---|---|---|---|---|
+|examinee_id|path|integer(int64)|true|none|
+
+> Example responses
+
+> 200 Response
+
+```json
+{
+  "id": 10,
+  "first_name": "string",
+  "last_name": "string",
+  "email": "string",
+  "phone_number": "string"
+}
+```
+
+<h3 id="getexamineebyid-responses">Responses</h3>
+
+|Status|Meaning|Description|Schema|
+|---|---|---|---|
+|200|[OK](https://tools.ietf.org/html/rfc7231#section-6.3.1)|Successful operation.|[ExamineeComponent](#schemaexamineecomponent)|
 
 <aside class="warning">
 To perform this operation, you must be authenticated by means of one of the following methods:
